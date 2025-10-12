@@ -13,4 +13,5 @@ An e-ink wrist gadget using a Pi Zero 2 W for the mcu, showing notifications, ti
 | Velcro strap                    | To mount on wrist           | 1   | $8.09  | https://www.amazon.co.uk/gp/product/B0F3J44H8C/ref=ox_sc_act_title_1?smid=A1XXSUHZVQSQ3X&psc=1           |
 | Pi Zero 2 W                     | Drive display, logic, comms | 1   | 0      | I have it                                                                                                |
 | 3D printed shell                | Mount everything            | 1   | 0      | 3D printed                                                                                               |
+| Solder              | Solder stuff           | 1   | $5.6     | https://www.amazon.co.uk/gp/product/B0CT5L7P8D/                                                                                           |
 | Shipping                        | Shipping                    | 1   | $9.3   | Pihut & amazon shipping                                                                                  |
